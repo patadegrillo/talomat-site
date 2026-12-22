@@ -11,26 +11,36 @@
   body {
     min-height: 100vh;
     display: flex; align-items: center; justify-content: center;
-    background: #170b26;
-    color: #f3efff;
+    background: #e9e9ee;
+    color: #111111;
     font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     text-align: center;
     padding: 24px;
   }
-  .card { max-width: 520px; }
-  img.logo { width: 128px; height: 128px; border-radius: 28px; }
-  h1 {
-    margin-top: 28px;
-    font-size: 44px; letter-spacing: 4px; font-weight: 800;
+  .card {
+    max-width: 520px;
+    background: #ffffff;
+    border-radius: 28px;
+    box-shadow: 0 18px 44px rgba(40, 25, 90, 0.13);
+    padding: 52px 44px 40px;
   }
-  h1 .accent { color: #a78bfa; }
+  img.logo {
+    width: 200px;
+    filter: drop-shadow(0 12px 16px rgba(60, 30, 120, 0.25));
+  }
+  h1 {
+    margin-top: 24px;
+    font-size: 44px; letter-spacing: 4px; font-weight: 800;
+    color: #111111;
+  }
+  h1 .accent { color: #673DE6; }
   .sub {
     margin-top: 10px;
-    font-size: 19px; color: #cdc3f5; font-weight: 600; letter-spacing: 1px;
+    font-size: 19px; color: #282040; font-weight: 600; letter-spacing: 1px;
   }
   .soon {
     display: inline-block;
-    margin-top: 34px;
+    margin-top: 32px;
     padding: 10px 26px;
     border: 2px solid #673DE6;
     border-radius: 999px;
@@ -38,13 +48,13 @@
     background: #673DE6;
     font-size: 16px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase;
   }
-  p.desc { margin-top: 30px; font-size: 16px; line-height: 1.6; color: #b7abdf; }
-  footer { margin-top: 44px; font-size: 13px; color: #7d6fb3; }
+  p.desc { margin-top: 28px; font-size: 16px; line-height: 1.6; color: #4a4266; }
+  footer { margin-top: 40px; font-size: 13px; color: #8a80a8; }
 </style>
 </head>
 <body>
   <div class="card">
-    <img class="logo" src="icon.png" alt="Talomat logo">
+    <img class="logo" src="t.png" alt="Talomat logo">
     <h1>TALO<span class="accent">MAT</span></h1>
     <div class="sub">Wrap Quote Calculator</div>
     <div class="soon">Coming Soon</div>
